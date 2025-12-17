@@ -1,0 +1,38 @@
+capacity_map = {
+    "r103_21": 650,
+    "rc101_21": 650,
+    "c204_21": 650,
+
+    "pr01_evrp": 200,
+    "pr02_evrp": 195,
+    "pr03_evrp": 190,
+    "pr04_evrp": 185,
+    "pr05_evrp": 180,
+    "pr06_evrp": 175,
+    "pr07_evrp": 200,
+    "pr08_evrp": 190,
+    "pr09_evrp": 180,
+    "pr10_evrp": 170,
+
+    "pr11_evrp": 200,
+    "pr12_evrp": 195,
+    "pr13_evrp": 190,
+    "pr14_evrp": 185,
+    "pr15_evrp": 180,
+    "pr16_evrp": 175,
+    "pr17_evrp": 200,
+    "pr18_evrp": 190,
+    "pr19_evrp": 180,
+    "pr20_evrp": 170,
+
+    "pr21_evrp": 200,
+    "pr22_evrp": 195,
+    "pr23_evrp": 190,
+    "pr24_evrp": 185,
+    "pr25_evrp": 180,
+    "pr26_evrp": 175,
+    "pr27_evrp": 200,
+    "pr28_evrp": 190,
+    "pr29_evrp": 180,
+    "pr30_evrp": 170
+}
